@@ -1,7 +1,7 @@
 {
   "version": 2,
   "buildCommand": "",
-  "framework": "nodejs",
+  "framework": "express",
   "functions": {
     "api/**": {
       "maxDuration": 10
