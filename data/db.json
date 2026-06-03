@@ -1,0 +1,127 @@
+{
+  "products": [
+    {
+      "id": "c1",
+      "name": "Caramel Macchiato",
+      "desc": "Smooth espresso with vanilla & caramel drizzle",
+      "price": 5.25,
+      "category": "coffee",
+      "img": "https://picsum.photos/id/225/300/200",
+      "type": "Hot Coffee"
+    },
+    {
+      "id": "c2",
+      "name": "Iced Vanilla Latte",
+      "desc": "Chilled latte, creamy vanilla bean",
+      "price": 5.75,
+      "category": "coffee",
+      "img": "https://picsum.photos/id/146/300/200",
+      "type": "Iced Coffee"
+    },
+    {
+      "id": "c3",
+      "name": "Double Espresso",
+      "desc": "Rich and bold double shot, aromatic",
+      "price": 3.5,
+      "category": "coffee",
+      "img": "https://picsum.photos/id/130/300/200",
+      "type": "Espresso Drinks"
+    },
+    {
+      "id": "c4",
+      "name": "Matcha Green Tea",
+      "desc": "Premium ceremonial matcha latte",
+      "price": 4.95,
+      "category": "non-coffee",
+      "img": "https://picsum.photos/id/152/300/200",
+      "type": "Non-Coffee"
+    },
+    {
+      "id": "p1",
+      "name": "Blueberry Muffin",
+      "desc": "Fresh baked, buttery muffin with streusel",
+      "price": 3.25,
+      "category": "pastry",
+      "img": "https://picsum.photos/id/264/300/200",
+      "type": "Pastries"
+    },
+    {
+      "id": "v1",
+      "name": "Elf Bar BC5000",
+      "desc": "Disposable 5000 puffs, blue razz ice",
+      "price": 18.99,
+      "category": "vape",
+      "img": "https://picsum.photos/id/21/300/200",
+      "type": "Disposable"
+    },
+    {
+      "id": "v2",
+      "name": "Vaporesso XROS 3",
+      "desc": "Pod system, adjustable airflow, sleek",
+      "price": 32.99,
+      "category": "vape",
+      "img": "https://picsum.photos/id/26/300/200",
+      "type": "Device"
+    },
+    {
+      "id": "v3",
+      "name": "Naked 100 Menthol",
+      "desc": "60mL e-liquid, icy menthol blast",
+      "price": 19.99,
+      "category": "vape",
+      "img": "https://picsum.photos/id/48/300/200",
+      "type": "E-Liquid"
+    },
+    {
+      "id": "v4",
+      "name": "Coils Pack (5pcs)",
+      "desc": "Mesh coils 0.6 ohm, long lasting",
+      "price": 14.5,
+      "category": "vape",
+      "img": "https://picsum.photos/id/74/300/200",
+      "type": "Accessory"
+    },
+    {
+      "id": "v5",
+      "name": "Starter Kit: Caliburn G3",
+      "desc": "Complete kit + 2 pods, best for beginners",
+      "price": 39.99,
+      "category": "vape",
+      "img": "https://picsum.photos/id/77/300/200",
+      "type": "Starter Kit"
+    }
+  ],
+  "users": [
+    {
+      "id": "demo1",
+      "email": "member@cloud.com",
+      "points": 280,
+      "password": "pass123",
+      "name": "Coffee Lover",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORDDEMO1",
+      "items": [
+        {
+          "id": "c1",
+          "name": "Caramel Macchiato",
+          "desc": "Smooth espresso with vanilla & caramel drizzle",
+          "price": 5.25,
+          "category": "coffee",
+          "img": "https://picsum.photos/id/225/300/200",
+          "type": "Hot Coffee"
+        }
+      ],
+      "total": 5.25,
+      "date": "2026-06-03T12:16:17.300Z",
+      "status": "confirmed",
+      "userId": "demo1"
+    }
+  ],
+  "cartByUserId": {
+    "demo1": []
+  }
+}
